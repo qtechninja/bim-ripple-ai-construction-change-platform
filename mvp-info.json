@@ -1,0 +1,19 @@
+{
+  "name": "BIM Ripple — AI Construction Change Platform",
+  "slug": "bim-ripple-ai-construction-change-platform",
+  "created_at": "2026-06-19T09:23:46.849Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://bim-ripple-ai-construction-change-platform-web.onrender.com",
+    "backend_prod": "https://bim-ripple-ai-construction-change-platform-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
